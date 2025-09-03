@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mein Bug Tracker</h1>
+
+    <form id="bugForm">
+        <input type="text" id="title" placeholder="Title des Bugs" required>
+        
+        <textarea id="description" placeholder="Beschreibung" required></textarea>
+        <label for="status">Status:</label>
+        <select id="status">
+            <option value="open">Offen</option>
+            <option value="In-Progress">In Bearbeitung</option>
+            <option value="Closed">Geschlossen</option>
+        </select>
+
+        <button type="submit">Bug hinzufügen</button>
+    </form>
+
+    <label for="statusFilter">Filter nach Status:</label>
+    <select id="statusFilter">
+        <option value="All">Alle</option>
+        <option value="open">Offen</option>
+        <option value="In-Progress">In Bearbeitung</option>
+        <option value="Closed">Erledigt</option>
+    </select>
+
+
+    <ul id="bug-list" class=""></ul>
+
+    <script src="app.js"></script>
+</body>
+</html>
